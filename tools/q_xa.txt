@@ -1,0 +1,5 @@
+[out:json][timeout:180];
+relation["route"~"^(subway|light_rail|monorail)$"](34.0,108.5,34.7,109.8);
+out geom;
+node(r);
+out geom;

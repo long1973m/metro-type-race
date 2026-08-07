@@ -1,0 +1,8 @@
+# macOS
+.DS_Store
+
+# AI-generated logo drafts (not part of the shipped product)
+assets/logo-drafts/
+
+# Internal dev notes (kept local only)
+ROADMAP.md
